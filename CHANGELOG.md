@@ -1,5 +1,11 @@
 # lg-luma
 
+## 3.29.1
+
+### Patch Changes
+
+- 0f024e5: Keep Luma running when a saved Lua widget uses fields this version cannot read. Preserve the skipped widget across settings changes so a compatible build can load it again.
+
 ## 3.29.0
 
 ### Minor Changes
